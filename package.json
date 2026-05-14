@@ -1,0 +1,27 @@
+{
+  "name": "matrix-file-bot",
+  "version": "1.0.0",
+  "description": "Matrix bot that watches a directory and posts file contents to a room",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "pm2:start": "npx pm2 start ecosystem.config.js",
+    "pm2:restart": "npx pm2 restart matrix-file-bot",
+    "pm2:stop": "npx pm2 stop matrix-file-bot",
+    "pm2:logs": "npx pm2 logs matrix-file-bot",
+    "health": "powershell -ExecutionPolicy Bypass -File .\\scripts\\health-check.ps1",
+    "emergency": "powershell -ExecutionPolicy Bypass -File .\\scripts\\emergency-check.ps1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chokidar": "^5.0.0",
+    "dotenv": "^17.4.1",
+    "matrix-bot-sdk": "^0.6.6",
+    "mime-types": "^2.1.35"
+  },
+  "devDependencies": {
+    "pm2": "^6.0.14"
+  }
+}

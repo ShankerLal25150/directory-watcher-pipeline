@@ -1,0 +1,18 @@
+# Node dependencies
+node_modules/
+
+# Secrets
+.env
+bot-storage.json
+
+# Runtime logs and PM2 data
+logs/
+.pm2/
+
+# Watch folder should stay empty in shared repo
+watch/*
+!watch/.gitkeep
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
